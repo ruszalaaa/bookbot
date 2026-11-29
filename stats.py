@@ -11,3 +11,13 @@ def split_chars(text):
             chars[lowered] = 1 
     
     return chars
+
+def sort_on(val):
+    return val[1]
+
+def chars_dict_to_sorted_list(chars):
+    chars_list = []
+    for char in chars:
+        chars_list.append((char, chars[char]))
+
+    return sorted(chars_list, reverse=True, key=sort_on)
